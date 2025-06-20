@@ -1,0 +1,30 @@
+# Build scripts
+build_linux.sh
+build-rt1170.sh
+build-rt500.sh
+build-rt700.sh
+
+# Build config
+CMakeLists.txt
+Makefile
+Makefile.def
+
+# License / metadata
+LICENSE.txt
+SBOM.spdx.json
+
+# Generated linker map
+vglite.map
+
+# Vendor code (board/SoC ports)
+vendor/
+
+# Dump / debug helpers (low code-analysis value)
+inc/dumpAPI.h
+VGLite/dumpAPI.c
+VGLite/vg_lite_dump.c
+VGLiteKernel/vg_lite_debug.h
+
+# Kernel Linux port + its Makefile
+VGLiteKernel/linux/
+VGLiteKernel/Makefile
