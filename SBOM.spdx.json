@@ -2,48 +2,47 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-06-12T02:23:37Z",
+    "created": "2026-11-04T11:18:55Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.20"
+    "licenseListVersion": "3.28"
   },
-  "name": "vglite-v25.06.00",
+  "name": "vglite-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/8e93f52d-6967-45c0-b6a6-9deca6506e23",
+  "documentNamespace": "https://nxp.com/spdx/6b66b187-490e-4375-a756-922f9e5e2ffd",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-8e93f52d-6967-45c0-b6a6-9deca6506e23",
+      "SPDXID": "SPDXRef-package-6b66b187-490e-4375-a756-922f9e5e2ffd",
       "name": "vglite",
-      "versionInfo": "v25.06.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "(MIT)",
       "licenseDeclared": "(MIT)",
-      "downloadLocation": "https://github.com/nxp-mcuxpresso/gpu-vglite",
+      "downloadLocation": "NOASSERTION",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-027e3ac3-0142-4da4-b9bd-970052f53362",
-      "name": "lvgl/lvgl",
-      "versionInfo": "v9.2.0",
+      "SPDXID": "SPDXRef-package-c3891c0d-a0a5-4efc-adb3-add2323edd5f",
+      "name": "VeriSilicon/VGLite_4.x",
+      "versionInfo": "REL_4.0.135_20260609",
       "licenseConcluded": "MIT",
-      "licenseDeclared": "MIT",
-      "homepage": "https://lvgl.io/",
+      "licenseDeclared": "NOASSERTION",
       "downloadLocation": "NOASSERTION",
-      "originator": "Organization: lvgl",
+      "originator": "Organization: verisilicon",
       "supplier": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:github/lvgl/lvgl@v9.2.0",
-          "referenceType": "purl"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "4ef9578c-2992-42c3-909f-bf3e615c3b03",
+          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "0c24a4a4-3156-48c5-a4ed-5d5a0a4cf49f",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/verisilicon/vglite_4.x@REL_4.0.135_20260609",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false
@@ -53,12 +52,17 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-8e93f52d-6967-45c0-b6a6-9deca6506e23"
+      "relatedSpdxElement": "SPDXRef-package-6b66b187-490e-4375-a756-922f9e5e2ffd"
     },
     {
-      "spdxElementId": "SPDXRef-package-8e93f52d-6967-45c0-b6a6-9deca6506e23",
+      "spdxElementId": "SPDXRef-package-6b66b187-490e-4375-a756-922f9e5e2ffd",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-027e3ac3-0142-4da4-b9bd-970052f53362"
+      "relatedSpdxElement": "SPDXRef-package-c3891c0d-a0a5-4efc-adb3-add2323edd5f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-6b66b187-490e-4375-a756-922f9e5e2ffd",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-c3891c0d-a0a5-4efc-adb3-add2323edd5f"
     }
   ]
 }
